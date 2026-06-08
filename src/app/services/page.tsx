@@ -32,6 +32,23 @@ export default function ServicesPage() {
         description="Comprehensive guidance for every stage—from campus to corner office."
       />
 
+      <section className="py-12">
+        <div className="mx-auto max-w-3xl px-4 text-center">
+          <h2 className="text-2xl font-bold text-secondary">Our Services</h2>
+          <p className="mt-4 text-muted">
+            Helping students and professionals accelerate their careers through expert guidance, preparation, and placement support.
+          </p>
+
+          <div className="mt-6">
+            <p className="font-semibold">Ready to Take the Next Step in Your Career?</p>
+            <p className="text-muted mt-2">Whether you're a student, fresher, or working professional, Elevate Careers is here to guide you toward better opportunities and long-term career growth.</p>
+            <Button href="/contact" variant="accent" className="mt-6">
+              Book a Free Consultation
+            </Button>
+          </div>
+        </div>
+      </section>
+
       <AnimatedSection className="gradient-mesh py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2">

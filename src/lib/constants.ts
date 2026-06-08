@@ -9,7 +9,7 @@ export const COMPANY = {
     "To become India's most trusted career development and placement consulting company.",
   location: "BTM Layout, Bengaluru, Karnataka, India",
   email: "info@elevatecareers.in",
-  whatsapp: "919876543210",
+  whatsapp: "917090612992",
   url: "https://elevatecareers.in",
 } as const;
 
@@ -30,23 +30,23 @@ export const STATS = [
 export const SERVICES = [
   {
     id: "resume",
-    title: "Resume Building",
+    title: "Resume Building & Optimization",
     description:
-      "ATS-optimized resumes tailored to your target role, industry, and experience level.",
+      "Stand out to recruiters with ATS-friendly, professionally structured resumes that showcase your skills, experience, and achievements.",
     icon: "FileText",
   },
   {
     id: "counseling",
     title: "Career Counseling",
     description:
-      "One-on-one sessions to clarify goals, choose the right path, and plan your next move.",
+      "Get clarity on your career path with personalized guidance for students, freshers, and professionals to identify the right opportunities, skills, and growth strategies.",
     icon: "Compass",
   },
   {
     id: "interview",
     title: "Interview Preparation",
     description:
-      "Structured prep for HR, technical, and behavioral rounds with proven frameworks.",
+      "Build confidence and crack interviews with mock sessions, detailed feedback, and proven strategies for HR, technical, and managerial rounds.",
     icon: "MessageSquare",
   },
   {
@@ -58,9 +58,9 @@ export const SERVICES = [
   },
   {
     id: "placement",
-    title: "Placement Assistance",
+    title: "Job Placement Assistance",
     description:
-      "Direct referrals, job matching, and application support with hiring partners.",
+      "Connect with the right opportunities through job identification, application strategy support, and hiring-process assistance to help secure rewarding careers.",
     icon: "Briefcase",
   },
   {
